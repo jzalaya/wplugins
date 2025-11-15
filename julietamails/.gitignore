@@ -1,0 +1,29 @@
+# WordPress
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Node modules (if using build tools in the future)
+node_modules/
+package-lock.json
+
+# Composer (if using in the future)
+vendor/
+composer.lock
+
+# Build files
+dist/
+build/

@@ -1,0 +1,314 @@
+/**
+ * Julieta Mails - Admin Styles
+ */
+
+/* Main Container */
+.julietamails-wrap {
+    margin: 20px 20px 0 0;
+}
+
+.julietamails-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Sidebar */
+.julietamails-sidebar {
+    flex: 0 0 400px;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+/* Tabs */
+.julietamails-tabs {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.julietamails-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+    font-size: 14px;
+}
+
+.julietamails-tab:hover {
+    background: #e9e9e9;
+}
+
+.julietamails-tab.active {
+    background: #2271b1;
+    color: #fff;
+    border-color: #2271b1;
+}
+
+.julietamails-tab .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+/* Tab Content */
+.julietamails-tab-content {
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+.julietamails-tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.julietamails-tab-content h2 {
+    margin-top: 0;
+    font-size: 20px;
+    border-bottom: 2px solid #2271b1;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* Fields */
+.julietamails-field {
+    margin-bottom: 20px;
+}
+
+.julietamails-field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1d2327;
+}
+
+.julietamails-field input[type="text"],
+.julietamails-field select,
+.julietamails-field textarea {
+    width: 100%;
+    max-width: 100%;
+}
+
+.julietamails-field .description {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #646970;
+    font-style: italic;
+}
+
+/* Color Picker */
+.julietamails-color-picker {
+    width: 100px !important;
+}
+
+/* Image Upload */
+.julietamails-image-upload .julietamails-image-preview {
+    margin-bottom: 10px;
+    min-height: 50px;
+    border: 2px dashed #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.julietamails-image-upload .julietamails-image-preview img {
+    display: block;
+    margin: 0 auto;
+}
+
+.julietamails-image-upload .julietamails-image-url {
+    margin-bottom: 10px;
+}
+
+.julietamails-upload-image,
+.julietamails-remove-image {
+    margin-right: 5px;
+}
+
+/* Code Editor */
+.julietamails-code-editor {
+    font-family: 'Courier New', monospace;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+/* Actions */
+.julietamails-actions {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    display: flex;
+    gap: 10px;
+}
+
+/* Utilities */
+.julietamails-utilities {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #ddd;
+}
+
+.julietamails-utilities h3 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.julietamails-utilities form {
+    margin-bottom: 15px;
+}
+
+.julietamails-utilities input[type="file"] {
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Preview Panel */
+.julietamails-preview-panel {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+.julietamails-preview-panel h2 {
+    margin-top: 0;
+    font-size: 20px;
+    border-bottom: 2px solid #2271b1;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.julietamails-device-preview {
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.julietamails-device-preview iframe {
+    width: 100%;
+    min-height: 600px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+}
+
+/* Preview Page */
+.julietamails-preview-body {
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+.julietamails-preview-header {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.julietamails-preview-header h1 {
+    margin: 0;
+    font-size: 24px;
+    flex: 1;
+}
+
+.julietamails-preview-header select {
+    min-width: 250px;
+}
+
+.julietamails-email-preview {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+    .julietamails-container {
+        flex-direction: column;
+    }
+
+    .julietamails-sidebar {
+        flex: 1;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 782px) {
+    .julietamails-preview-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .julietamails-preview-header h1 {
+        font-size: 20px;
+    }
+
+    .julietamails-preview-header select {
+        width: 100%;
+    }
+
+    .julietamails-actions {
+        flex-direction: column;
+    }
+
+    .julietamails-actions .button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* WordPress Admin Overrides */
+.julietamails-wrap .notice {
+    margin: 20px 0;
+}
+
+/* Loading Animation */
+.julietamails-loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #2271b1;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
